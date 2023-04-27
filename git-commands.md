@@ -16,3 +16,11 @@ Git is a widely used modern version control system for tracking changes in compu
 **3. git status :** The git status command tells the current state of the repository.The command provides the current working branch. If the files are in the staging area, but not committed, it will be shown by the git status. Also, if there are no changes, it will show the message no changes to commit, working directory clean.
 
        git status
+
+**4. git add :** Add command is used after checking the status of the files, to add those files to the staging area. Before running the commit command, "git add" is used to add any new or modified files.
+  
+      git add .
+
+**5. git commit :**  The commit command makes sure that the changes are saved to the local repository. The command "git commit –m <message>" allows you to describe everyone and help them understand what has happened.
+      
+      git commit -m "commit message"
