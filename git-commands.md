@@ -24,3 +24,14 @@ Git is a widely used modern version control system for tracking changes in compu
 **5. git commit :**  The commit command makes sure that the changes are saved to the local repository. The command "git commit –m <message>" allows you to describe everyone and help them understand what has happened.
       
       git commit -m "commit message"
+
+**6. git branch :** The git branch command is used to determine what branch the local repository is on. The command enables adding and deleting a branch.
+
+      # Create a new branch
+       git branch <branch_name> 
+
+     # List all remote or local branches
+       git branch -a
+    
+     # Delete a branch
+      git branch -d <branch_name>
