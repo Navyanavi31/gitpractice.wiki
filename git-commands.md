@@ -12,3 +12,7 @@ Git is a widely used modern version control system for tracking changes in compu
 **2. git init :** The command git init is used to create an empty Git repository. After the git init command is used, a .git folder is created in the directory with some subdirectories. Once the repository is initialized, the process of creating other files begins.
 
        git init
+
+**3. git status :** The git status command tells the current state of the repository.The command provides the current working branch. If the files are in the staging area, but not committed, it will be shown by the git status. Also, if there are no changes, it will show the message no changes to commit, working directory clean.
+
+       git status
