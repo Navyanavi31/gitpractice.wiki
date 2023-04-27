@@ -1,0 +1,14 @@
+## what is git?
+
+Git is a widely used modern version control system for tracking changes in computer files. The term version control system suggests a system that records all the changes made to a file or set of data, so a specific version can be considered whenever needed. This feature makes the process of collaboration so feasible with all team members, making it considerably more comfortable to work over a big projec
+
+## Git Commands: Working With Local Repositories
+
+**1. git config :** The git config command is used initially to configure the user.name and user.email. This specifies what email id and username will be used from a local repository.
+
+       git config --global user.name “any user name”
+       git config --global user.email <email id> 
+
+**2. git init :** The command git init is used to create an empty Git repository. After the git init command is used, a .git folder is created in the directory with some subdirectories. Once the repository is initialized, the process of creating other files begins.
+
+       git init
