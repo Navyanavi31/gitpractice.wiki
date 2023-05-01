@@ -2,7 +2,7 @@
 
 Git is a widely used modern version control system for tracking changes in computer files. The term version control system suggests a system that records all the changes made to a file or set of data, so a specific version can be considered whenever needed. This feature makes the process of collaboration so feasible with all team members, making it considerably more comfortable to work over a big projec
 
-## Git Commands: Working With Local Repositories
+## Git Commands
 
 **1. git config :** The git config command is used initially to configure the user.name and user.email. This specifies what email id and username will be used from a local repository.
 
@@ -50,7 +50,14 @@ Git is a widely used modern version control system for tracking changes in compu
 **10. git log :** This command is used to check the commit history.
 
       git log  
-**11.  git remote :** Git Remote command is used to connect your local repository to the remote server.
+**11. git remote :** Git Remote command is used to connect your local repository to the remote server.
 
       git remote add origin url
-**12. **
+**12. checkout :** The git branch command can be used to create a new branch. Once created you can then use git checkout new_branch to switch to that branch.
+
+       git checkout branch_name
+
+       #create and switch branch
+       git checkout -b branch_name
+
+**13.**
