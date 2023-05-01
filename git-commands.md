@@ -50,3 +50,7 @@ Git is a widely used modern version control system for tracking changes in compu
 **10. git log :** This command is used to check the commit history.
 
       git log  
+**11.  git remote :** Git Remote command is used to connect your local repository to the remote server.
+
+      git remote add origin url
+**12. **
