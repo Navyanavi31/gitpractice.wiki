@@ -35,3 +35,18 @@ Git is a widely used modern version control system for tracking changes in compu
     
      # Delete a branch
       git branch -d <branch_name>
+
+**7. git push :** It is used to upload local repository content to a remote repository.
+
+      git push [variable name] master  
+
+**8. git pull :** Pull command is used to receive data from GitHub. It fetches and merges changes on the remote server to your working directory.
+
+      git pull URL  
+
+**9. git merge :** This command is used to merge the specified branches history into the current branch.
+
+      git merge BranchName  
+**10. git log :** This command is used to check the commit history.
+
+      git log  
