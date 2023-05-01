@@ -60,4 +60,10 @@ Git is a widely used modern version control system for tracking changes in compu
        #create and switch branch
        git checkout -b branch_name
 
-**13.**
+**13. git commit --amend :** It is used to modify the most recent commit.
+
+      git commit --amend -m "type commit msg here"
+
+**14. git rebase :**
+
+**15. depth :** 
